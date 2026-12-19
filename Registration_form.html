@@ -7,6 +7,7 @@
     </head>
     <body>
         <h2>Registration Form</h2>
+        <form action="/action">
         <p>Please enter your details here..</p>
         <label><b>Enter your name :</b></label>
         <div>
@@ -46,5 +47,28 @@
         <br>
         <label><b>City:</b></label>
         <textarea name="city" id="city" rows="1"></textarea>
+        <div>
+            <br>
+            <label for="Profession"><b>Please select your Categoty</b></label>
+            <select name="Profession" id="profession">
+                <option value="student">Student</option>
+                <option value="dev">Developer</option>
+                <option value="emp">Employee</option>
+            </select>
+        </div>
+        <div>
+            <br>
+            Do you agree to all terms of service?
+            <input type="checkbox" id="tos_agree" name="tos_agree"/>
+            <label for="tos_agree"><b>Yes, I agree</b></label>
+        </div>
+        <div>
+            <label for="sub" >Submit you registration</label>
+            <button>Submit</button>
+            <br>
+        </div>
+        <br>
+        <b>THANK YOU...</b>
+        </form>
     </body>
 </html>
